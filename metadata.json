@@ -1,0 +1,5 @@
+{
+  "name": "AlphaTrade AI - Options Bot",
+  "description": "A professional-grade AI-powered options trading dashboard featuring real-time market analysis, automated risk management with 3% trailing stop-loss, and Gemini-driven trade signals.",
+  "requestFramePermissions": []
+}
